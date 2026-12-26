@@ -1,0 +1,10 @@
+[
+  {"id": "wifi", "nom": "Wi-Fi", "version": "1.0",
+   "desc": "Cherche les réseaux, se connecte et retient les mots de passe."},
+  {"id": "messages", "nom": "Messages", "version": "1.0",
+   "desc": "Discute avec un téléphone connecté au même Wi-Fi."},
+  {"id": "de", "nom": "Dé", "version": "1.0",
+   "desc": "Un dé à six faces : touche l'écran pour le lancer."},
+  {"id": "chrono", "nom": "Chrono", "version": "1.0",
+   "desc": "Chronomètre au dixième de seconde."}
+]
